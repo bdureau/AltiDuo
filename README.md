@@ -21,3 +21,7 @@ If you do not have the board, you could even run that code without any modificat
 # Quick altimeter Presentation 
 You can take a look at the following YouTube video for a quick overview of the altimeter
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/tyCT6ZZCWO4/0.jpg)](https://www.youtube.com/watch?v=tyCT6ZZCWO4)
+
+## Website
+
+Documentation and more information about my altimeters and my rocketry projects: [Bear Altimeters](https://bear.altimeter.bdureau.com/)
